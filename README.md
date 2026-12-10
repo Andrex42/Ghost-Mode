@@ -4,6 +4,8 @@
 
 Ghost Mode is a first-person mystery puzzle game by POLIMI Game Collective, built in Unity. You play a night photographer whose friend Dani vanishes after sending a photo from a closed metro station. Follow her trail through the city and use your camera to uncover clues hidden across three realities.
 
+**Tags** · First-Person · Mystery · Puzzle · Photography · Exploration · Unity · HTML5 · Windows
+
 [Play Ghost Mode or download the Windows build on itch.io](https://polimi-game-collective.itch.io/ghost-mode)
 
 ## Play the prototype
